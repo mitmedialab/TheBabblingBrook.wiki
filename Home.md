@@ -2,6 +2,6 @@ Welcome to the TheBabblingBrook wiki!
 
 - [General Development Notes](https://github.com/c4fcm/TheBabblingBrook/wiki/General-Development-Notes): miscellaneous useful stuff that can then be pulled out as 'special topics', below.
 
-## Special Topics / Tutorial
+### Special Topics / Tutorials
 
 - [Rasbperry Pi Setup](https://github.com/c4fcm/TheBabblingBrook/wiki/Raspberry-Pi-Installation)
