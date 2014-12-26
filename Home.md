@@ -1,4 +1,7 @@
 Welcome to the TheBabblingBrook wiki!
 
-* [Rasbperry Pi Setup](https://github.com/c4fcm/TheBabblingBrook/wiki/Raspberry-Pi-Installation)
-* [General Development Notes](https://github.com/c4fcm/TheBabblingBrook/wiki/General-Development-Notes)
+- [General Development Notes](https://github.com/c4fcm/TheBabblingBrook/wiki/General-Development-Notes): miscellaneous useful stuff that can then be pulled out as 'special topics', below.
+
+## Special Topics / Tutorial
+
+- [Rasbperry Pi Setup](https://github.com/c4fcm/TheBabblingBrook/wiki/Raspberry-Pi-Installation)
