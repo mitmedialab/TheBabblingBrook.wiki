@@ -7,4 +7,5 @@ Welcome to the TheBabblingBrook wiki!
 
 ### Special Topics / Tutorials
 
-- [Rasbperry Pi Setup](https://github.com/c4fcm/TheBabblingBrook/wiki/Raspberry-Pi-Installation)
+- [Rasbperry Pi Setup](https://github.com/c4fcm/TheBabblingBrook/wiki/Raspberry-Pi-Installation) - SD card formatting, setting up ssh + wireless, etc.
+
