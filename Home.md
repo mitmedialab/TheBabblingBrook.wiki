@@ -20,3 +20,9 @@ Following instructions, here:
 http://www.raspberrypi.org/forums/viewtopic.php?t=30057
 http://raspberrypi-aa.github.io/session3/audio.html
 
+In order to make sure audio will go out of the headphone jack, use the amixer command (may need to install if using Occidentalis), here:
+
+http://www.raspberrypi.org/documentation/configuration/audio-config.md
+
+
+
