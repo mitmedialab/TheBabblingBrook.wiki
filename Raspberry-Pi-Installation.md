@@ -24,4 +24,10 @@ https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh/enabling-ss
 Guide here:
 http://www.raspberrypi.org/forums/viewtopic.php?f=26&t=7280
 
+## Using Occidentalis (Adafruit alternative to NOOBS)
 
+- Burn the SD image
+- Boot up
+- Performing 'resize' takes ... a looong time ... 
+- Follow instructions, here: https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis
+- 
