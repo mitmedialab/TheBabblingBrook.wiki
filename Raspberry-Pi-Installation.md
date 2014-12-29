@@ -29,4 +29,6 @@ http://www.raspberrypi.org/forums/viewtopic.php?f=26&t=7280
 - Burn the SD image
 - Boot up
 - Performing 'resize' takes ... a looong time ... 
-- Follow instructions, here, to get wifi working: https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis
+- login as 'pi', password 'raspberry'
+- If you can connect to a 'password-less' network, then you should be good to go. Otherwise, follow instructions, here, to get connected to a wifi network with a password (it requires editing a single file): https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis 
+- (Note: even with an open network, I had to enter the name of the network using the previous bullet point's instructions -- then I deleted the line for the password.)
