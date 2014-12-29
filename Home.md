@@ -12,7 +12,7 @@ Welcome to the TheBabblingBrook wiki!
 ### Sensors
 
 - [Setting up general Arduino-based sensors](https://github.com/c4fcm/TheBabblingBrook/wiki/Sensors)
-
+- http://www.raspberrypi.org/documentation/usage/audio/
 ### Speakers
 
 Following instructions, here:
