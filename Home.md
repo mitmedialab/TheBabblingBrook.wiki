@@ -9,3 +9,6 @@ Welcome to the TheBabblingBrook wiki!
 
 - [Rasbperry Pi Setup](https://github.com/c4fcm/TheBabblingBrook/wiki/Raspberry-Pi-Installation) - SD card formatting, setting up ssh + wireless, etc.
 
+### Sensors
+
+- [Setting up general Arduino-based sensors](https://github.com/c4fcm/TheBabblingBrook/wiki/Sensors)
