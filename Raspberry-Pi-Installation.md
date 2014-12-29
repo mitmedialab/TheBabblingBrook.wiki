@@ -30,5 +30,47 @@ http://www.raspberrypi.org/forums/viewtopic.php?f=26&t=7280
 - Boot up
 - Performing 'resize' takes ... a looong time ... 
 - login as 'pi', password 'raspberry'
-- If you can connect to a 'password-less' network, then you should be good to go. Otherwise, follow instructions, here, to get connected to a wifi network with a password (it requires editing a single file): https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis 
-- (Note: even with an open network, I had to enter the name of the network using the previous bullet point's instructions -- then I deleted the line for the password.)
+- Follow instructions, here, to get connected to a wifi network with a password (it requires editing a single file): https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/setting-up-wifi-with-occidentalis 
+- The instructions above say to edit the file: sudo nano /etc/network/interfaces. The shorter version they suggest didn't work.  The longer version, which did work, is here: 
+
+`auto lo`
+
+`iface lo inet loopback`
+`iface eth0 inet dhcp`
+
+`auto wlan0`
+`allow-hotplug wlan0`
+`iface wlan0 inet dhcp`
+   `wpa-scan-ssid 1`
+   `wpa-ap-scan 1`
+   `wpa-key-mgmt WPA-PSK`
+   `wpa-proto RSN WPA`
+   `wpa-pairwise CCMP TKIP`
+   `wpa-group CCMP TKIP`
+   `wpa-ssid "My Secret SSID"`
+   `wpa-psk "My SSID PSK"`
+
+`iface default inet dhcp`
+
+To connect at MIT, I edited this file to look like this:
+
+`auto lo`
+
+`iface lo inet loopback`
+`iface eth0 inet dhcp`
+
+`auto wlan0`
+`allow-hotplug wlan0`
+`iface wlan0 inet dhcp`
+   `wpa-scan-ssid 1`
+   `wpa-ap-scan 1`
+   `wpa-key-mgmt WPA-PSK`
+   `wpa-proto RSN WPA`
+   `wpa-pairwise CCMP TKIP`
+   `wpa-group CCMP TKIP`
+   `wpa-ssid "My Secret SSID"`
+   `wpa-psk "My SSID PSK"`
+
+`iface default inet dhcp`
+
+I'm not sure yet, but I think this means that if you're on the same wifi network, you can just type 'ssh raspberrypi.local' and get in!
