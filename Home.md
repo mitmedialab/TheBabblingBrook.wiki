@@ -13,8 +13,10 @@ Welcome to the TheBabblingBrook wiki!
 
 - [Setting up general Arduino-based sensors](https://github.com/c4fcm/TheBabblingBrook/wiki/Sensors)
 - http://www.raspberrypi.org/documentation/usage/audio/
+
 ### Speakers
 
 Following instructions, here:
 http://www.raspberrypi.org/forums/viewtopic.php?t=30057
+http://raspberrypi-aa.github.io/session3/audio.html
 
