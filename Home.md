@@ -17,13 +17,16 @@ Welcome to the TheBabblingBrook wiki!
 
 ### Speakers
 
-Following instructions, here:
-http://www.raspberrypi.org/forums/viewtopic.php?t=30057
-http://raspberrypi-aa.github.io/session3/audio.html
-
-In order to make sure audio will go out of the headphone jack, use the amixer command (may need to install if using Occidentalis), here:
+I followed the instructions for setting up the Google voice translate thing (in the associated issue in this repo), which required installing some 'alsa-' related tools, and then also, in order to make sure audio will go out of the headphone jack, use the amixer command (may need to install if using Occidentalis), here:
 
 http://www.raspberrypi.org/documentation/configuration/audio-config.md
+
+This required additionally installing 'amixer', via:
+
+> sudo apt-get install mpg321 
+
+And making sure that we've set the output to the headphone jack, via:
+> sudo amixer cset numid=3 1
 
 
 
