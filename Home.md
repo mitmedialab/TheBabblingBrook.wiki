@@ -31,5 +31,8 @@ And making sure that we've set the output to the headphone jack, via:
 
 > sudo amixer cset numid=3 1
 
+# Speech Synthesis on the Pi
 
+A nice guide to various options, here:
+http://elinux.org/RPi_Text_to_Speech_%28Speech_Synthesis%29
 
