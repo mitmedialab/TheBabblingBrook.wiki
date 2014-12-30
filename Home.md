@@ -13,6 +13,7 @@ Welcome to the TheBabblingBrook wiki!
 
 - [Setting up general Arduino-based sensors](https://github.com/c4fcm/TheBabblingBrook/wiki/Sensors)
 - http://www.raspberrypi.org/documentation/usage/audio/
+- Need to install serial via sudo apt-get install python-serial
 
 ### Speakers
 
