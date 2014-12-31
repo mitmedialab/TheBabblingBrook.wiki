@@ -9,3 +9,5 @@
 - Monday, Dec 29. DWB. Got Google Text-To-Speech API working. Also: reading in values from 10 DOF sensor: temp, barometric pressure, and compass heading.  Python script gets values from sensor via Arduino and converts to speech using remote API.  Needed to modify sound defaults (made note of this in the wiki).  Next step: a more robust 'call and response' Serial interface between the Arduino and the RPi. Video demo: https://www.youtube.com/watch?v=1SNMgbJMnVA&feature=youtu.be [Time: about 5 hours].
 
 - Tuesday, Dec 30. DWB. Worked on serial interface between RPi and Arduino.  Have basic 'RPi asks Arduino for value, listens for response' functionality working now when testing with laptop, along with error catching in the python script.  Next: try on RPi.  [Time: 2 hours]
+
+- Wed, Dec 31. DWB.  Now the RPi first queries the sensor for a reading over serial, and the sensor replies with a value.  This should be more stable.  Use: pitchrollheading_talkback.ino loaded on the arduino, and rpi_talkback.py on the RPi.
