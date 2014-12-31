@@ -10,4 +10,4 @@
 
 - Tuesday, Dec 30. DWB. Worked on serial interface between RPi and Arduino.  Have basic 'RPi asks Arduino for value, listens for response' functionality working now when testing with laptop, along with error catching in the python script.  Next: try on RPi.  [Time: 2 hours]
 
-- Wed, Dec 31. DWB.  Now the RPi first queries the sensor for a reading over serial, and the sensor replies with a value.  This should be more stable.  Use: pitchrollheading_talkback.ino loaded on the arduino, and rpi_talkback.py on the RPi. [Time: 2 hours]
+- Wed, Dec 31. DWB.  Now the RPi first queries the sensor for a reading over serial, and the sensor replies with a value.  This should be more stable.  Use: pitchrollheading_talkback.ino loaded on the arduino, and rpi_talkback.py on the RPi. [Time: 1.5 hours]
