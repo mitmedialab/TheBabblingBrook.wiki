@@ -2,4 +2,10 @@
 
 ### Development log
 
-- Monday, Dec 29.  Got Google Text-To-Speech API working. Also: reading in values from 10 DOF sensor: temp, barometric pressure, and compass heading.  Python script gets values from sensor via Arduino and converts to speech using remote API.  Next step: a more robust 'call and response' Serial interface between the Arduino and the RPi.  Video demo: https://www.youtube.com/watch?v=1SNMgbJMnVA&feature=youtu.be
+- Dec 26.  Looked into to options for easy ssh into R-Pi, Raspbian vs. Occidentalis, etc. [Time: 1 hour]
+
+- Sunday, Dec 28.  Soldered together 10 DOF sensors, tested out with Arduino.  [Time: 1 hour]
+
+- Monday, Dec 29.  Got Google Text-To-Speech API working. Also: reading in values from 10 DOF sensor: temp, barometric pressure, and compass heading.  Python script gets values from sensor via Arduino and converts to speech using remote API.  Needed to modify sound defaults (made note of this in the wiki).  Next step: a more robust 'call and response' Serial interface between the Arduino and the RPi. [Time: about 5 hours].  Video demo: https://www.youtube.com/watch?v=1SNMgbJMnVA&feature=youtu.be
+
+- Tuesday, Dec 30. Worked on serial interface between RPi and Arduino.  Have basic 'RPi asks Arduino for value, listens for response' functionality working now when testing with laptop, along with error catching in the python script.  Next: try on RPi.  [Time: 2 hours]
