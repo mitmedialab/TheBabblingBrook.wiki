@@ -1,6 +1,6 @@
 (Just gathering some notes here; for whatever ends up being useful, we can pull it out into separate 'guides / tutorials' and etc.)
 
-### Development log
+### Development log, DWB
 
 - Dec 26. DWB. Looked into to options for easy ssh into R-Pi, Raspbian vs. Occidentalis, etc. [Time: 1 hour]
 
@@ -11,3 +11,5 @@
 - Tuesday, Dec 30. DWB. Worked on serial interface between RPi and Arduino.  Have basic 'RPi asks Arduino for value, listens for response' functionality working now when testing with laptop, along with error catching in the python script.  Next: try on RPi.  [Time: 2 hours]
 
 - Wed, Dec 31. DWB.  Now the RPi first queries the sensor for a reading over serial, and the sensor replies with a value.  This should be more stable.  Use: pitchrollheading_talkback.ino loaded on the arduino, and rpi_talkback.py on the RPi. [Time: 1.5 hours]
+
+- We, Jan 7. DWB.  Spent some time with Catherine and James learning about the vacuum-forming process; installed Flask locally for use in testing the Joke API. [Time: 1 hour]
